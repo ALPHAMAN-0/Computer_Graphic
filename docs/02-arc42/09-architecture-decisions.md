@@ -1,0 +1,17 @@
+# 9. Architecture decisions
+
+Each significant decision is an ADR in the MADR format. The full records are in [../04-adr/](../04-adr/README.md). The table lists every ADR.
+
+| ADR | Title | Status | Date |
+|-----|-------|--------|------|
+| [0001](../04-adr/0001-use-markdown-architectural-decision-records.md) | Use Markdown Architectural Decision Records | accepted | 2026-12-06 |
+| [0002](../04-adr/0002-cpp-opengl-glut-for-graphics.md) | Use C++ with OpenGL and GLUT | accepted | 2026-11-18 |
+| [0003](../04-adr/0003-hand-written-line-and-circle-algorithms.md) | Write the DDA, Bresenham and Midpoint Circle algorithms by hand for Problem 1 | accepted | 2026-11-18 |
+| [0004](../04-adr/0004-opengl-builtin-primitives-for-village-scene.md) | Use OpenGL built-in primitives for the village scene | accepted | 2026-11-18 |
+| [0005](../04-adr/0005-screenshot-capture-harness.md) | Capture screenshots with a harness that includes the scene file | accepted | 2026-11-18 |
+| [0006](../04-adr/0006-generate-report-from-sources.md) | Generate the report from the source files and the console output | accepted | 2026-11-18 |
+| [0007](../04-adr/0007-shell-script-build-without-build-system.md) | Build with a shell script and the plain C++ compiler, without a build system | accepted | 2026-11-18 |
+
+The dates of ADR-0002 to ADR-0007 are the first commit that contains the evidence. The decisions may be older.
+
+**Evidence:** `docs/04-adr/README.md`
